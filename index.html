@@ -7,8 +7,7 @@
   html,body{background:#000;height:100%;overflow:hidden;font-family:-apple-system,Arial,sans-serif}
   #stage{position:relative;width:min(100vw,calc(100vh*9/16));height:min(100vh,calc(100vw*16/9));margin:0 auto;background:#000;overflow:hidden}
   .slide{position:absolute;inset:0;background-size:cover;background-position:center;opacity:0;transition:opacity 700ms ease}
-  .slide.active{opacity:1;animation:kb 5600ms ease forwards}
-  @keyframes kb{from{background-size:106%}to{background-size:100%}}
+  .slide.active{opacity:1}
   #bar{position:absolute;top:0;left:0;height:4px;width:0;background:#D4AF16;z-index:10}
   #controls{position:absolute;bottom:16px;left:0;right:0;z-index:20;display:flex;gap:10px;justify-content:center;opacity:0;transition:opacity .3s}
   #stage:hover #controls{opacity:1}
